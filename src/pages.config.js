@@ -1,11 +1,12 @@
 import Home from './pages/Home';
-
+import WidgetEditor from './pages/WidgetEditor';
 
 export const PAGES = {
-    "Home": Home,
-}
+  Home,
+  WidgetEditor,
+};
 
 export const pagesConfig = {
-    mainPage: "Home",
-    Pages: PAGES,
+  mainPage: 'Home',
+  Pages: PAGES,
 };
